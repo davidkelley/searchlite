@@ -7,7 +7,7 @@
 	},
 	"dependencies": {
 		"searchlite-js": "file:../../searchlite-node",
-		"zod": "^4.3.6"
+		"zod": "^4.6.6"
 	},
 	"devDependencies": {
 		"tsx": "^4.22.4",
